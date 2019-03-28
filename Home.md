@@ -1,0 +1,1 @@
+# [Click here for the wiki!](https://mkdocs-test-pqtato.readthedocs.io/en/latest/)
